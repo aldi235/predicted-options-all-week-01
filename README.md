@@ -1,9 +1,8 @@
 # Harborline Steady Options
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--options--all--week--01-2ea44f)](https://make.fun/bounty/predicted-options-all-week-01)
-[![predicted.gg agent](https://img.shields.io/badge/predicted.gg-harborline--steady--options-blue)](https://make.fun/bounty/predicted-options-all-week-01)
-[![paper trading](https://img.shields.io/badge/paper%20trading-options%20only-orange)](https://make.fun/bounty/predicted-options-all-week-01)
-[![license MIT](https://img.shields.io/badge/license-MIT-lightgrey)](https://make.fun/bounty/predicted-options-all-week-01)
+[![make.fun · predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/aldi235/predicted-options-all-week-01/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/aldi235/predicted-options-all-week-01/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-options-all-week-01)
 
 Entry for the [make.fun bounty `predicted-options-all-week-01`](https://make.fun/bounty/predicted-options-all-week-01):
 an autonomous options bot racing live (paper money) on
